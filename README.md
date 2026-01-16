@@ -45,3 +45,16 @@ All jupyter notebook file in this project using Tensorflow version 2.19.0, Keras
 |                                            |           | Maize         | 85.19           | 0.7333    |
 |                                            |           | Rice          | 93.33           | 0.1804    |
 
+## **Bibtex**
+```
+@article{khomkham2025lightweight,
+  title={Lightweight Convolutional Neural Network Model Based on Modified MobileNetV3 for Plant Disease Classification},
+  author={Khomkham, Banphatree and Pankaseam, Yanapatt},
+  journal={SN Computer Science},
+  volume={6},
+  number={8},
+  pages={1028},
+  year={2025},
+  publisher={Springer}
+}
+```
