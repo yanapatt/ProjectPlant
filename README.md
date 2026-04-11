@@ -1,4 +1,4 @@
-# **Lightweight Convolutional Neural Network Model Based on Modified MobileNetV3 for Plant Disease Classification**
+# [Lightweight Convolutional Neural Network Model Based on Modified MobileNetV3 for Plant Disease Classification](https://doi.org/10.1007/s42979-025-04607-9)
 ## **Environment setup** 
 All jupyter notebook file in this project using Tensorflow version 2.19.0, Keras version 3.10.0 and Python version 3.12.11 on Google Colab runtime using Nvidia Tesla T4 GPU (15.0 GB of GPU memory) and 12.67 GB of RAM in the Colab instance.
 ## **Datasets**
